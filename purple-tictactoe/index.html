@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purple Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <img src="logo.png" class="logo" alt="Logo">
+        <h1>Level Up Tic-Tac-Toe</h1>
+    </header>
+
+    <div class="score-bar">
+        <p>X: <span id="scoreX">0</span></p>
+        <p>Draws: <span id="draws">0</span></p>
+        <p>O: <span id="scoreO">0</span></p>
+    </div>
+
+    <div id="board" class="board"></div>
+
+    <div class="controls">
+        <button onclick="undoMove()">Undo</button>
+        <button onclick="resetBoard()">Restart</button>
+    </div>
+
+    <p id="turnText">Player X's turn</p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+/* Background */
+body {
+    margin: 0;
+    background: #11001b;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* Header */
+.header {
+    padding: 20px 0;
+}
+.header h1 {
+    font-size: 36px;
+    margin: 10px 0 0;
+    text-shadow: 0 0 10px #b07cff;
+}
+.logo {
+    width: 70px;
+    border-radius: 12px;
+}
+
+/* Scoreboard */
+.score-bar {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+/* Game Board */
+.board {
+    width: 310px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+}
+.cell {
+    width: 100px;
+    height: 100px;
+    background: #3d1466;
+    border-radius: 10px;
+    border: 2px solid #a06cff;
+    color: white;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.cell:hover {
+    background: #552080;
+}
+
+/* Winner highlight */
+.win {
+    background: #8e3fff !important;
+    box-shadow: 0 0 20px #c97aff;
+}
+
+/* Buttons */
+.controls {
+    margin-top: 20px;
+}
+button {
+    background: #7d2cff;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    color: white;
+    border-radius: 6px;
+    margin: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #9e50ff;
+}
+button:hover {
+    background: #a96bff;
+}
+
+/* Turn text */
+#turnText {
+    font-size: 20px;
+    margin-top: 15px;
+    text-shadow: 0 0 10px #cba7ff;
+}
